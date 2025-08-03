@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The Tag Zone - FAQ</title>
+  <style>
+    :root {
+      --primary-color: #007bff;
+      --bg-color: #f4faff;
+      --text-color: #002244;
+      --nav-bg: #ffffff;
+      --card-bg: #ffffff;
+      --shadow-color: rgba(0, 0, 0, 0.1);
+    }
+    body.dark {
+      --primary-color: #66b2ff;
+      --bg-color: #121212;
+      --text-color: #ffffff;
+      --nav-bg: #1f1f1f;
+      --card-bg: #1e1e1e;
+      --shadow-color: rgba(255, 255, 255, 0.05);
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      line-height: 1.6;
+      transition: background-color 0.3s, color 0.3s;
+    }
+    header {
+      background: linear-gradient(135deg, var(--primary-color), #00c6ff);
+      color: white;
+      padding: 2rem 2rem;
+      text-align: center;
+    }
+    header img {
+      width: 120px;
+      margin-bottom: 1rem;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+    nav {
+      background-color: var(--nav-bg);
+      box-shadow: 0 2px 4px var(--shadow-color);
+      padding: 1rem;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      color: var(--primary-color);
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #0056b3;
+    }
+    .toggle-container {
+      position: absolute;
+      top: 1.5rem;
+      right: 2rem;
+    }
+    .toggle-container button {
+      background-color: var(--primary-color);
+      border: none;
+      color: white;
+      padding: 0.5rem 1rem;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    main {
+      padding: 2rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+    section {
+      background-color: var(--card-bg);
+      border-radius: 10px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 4px 6px var(--shadow-color);
+    }
+    @media (max-width: 768px) {
+      header h1 { font-size: 2rem; }
+      nav { flex-direction: column; gap: 1rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toggle-container">
+    <button onclick="toggleDarkMode()">Toggle Dark Mode</button>
+  </div>
+  <header>
+    <img src="logo.png" alt="The Tag Zone Logo" />
+    <h1>The Tag Zone</h1>
+    <p>Your #1 Gorilla Tag Tips and News Fan Hub</p>
+  </header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="tips.html">Tips</a>
+    <a href="news.html">News</a>
+    <a href="faq.html">FAQ</a>
+  </nav>
+  <main>
+    <section>
+      
+<h2>FAQ</h2>
+<input type="text" id="searchInput" onkeyup="filterFAQ()" placeholder="Search questions..." style="width:100%;padding:10px;margin-bottom:20px;font-size:16px;"/>
+<div id="faq-list">
+<p><strong>Can I get banned for using mods?</strong><br>Yes, using mods in public lobbies or official servers can result in a ban. Always use mods in private lobbies.</p>
+<p><strong>What are the most popular Gorilla Tag maps?</strong><br>The most popular maps include Forest, Canyon, City, and Mountains.</p>
+<p><strong>How do I report a toxic player?</strong><br>Use the in-game computer terminal or contact the Gorilla Tag moderation team through the official Discord.</p>
+<p><strong>Can I use a keyboard and mouse in Gorilla Tag?</strong><br>No, Gorilla Tag is a VR-only game and does not support non-VR input like keyboard and mouse.</p>
+<p><strong>What VR headsets are compatible with Gorilla Tag?</strong><br>Gorilla Tag works with Meta Quest (1, 2, 3), Rift S, HTC Vive, Valve Index, and other SteamVR-compatible headsets.</p>
+<p><strong>How do I unlock cosmetics?</strong><br>Cosmetics can be purchased in the City map using shiny rocks, which regenerate daily or can be bought with real money.</p>
+<p><strong>How often does Gorilla Tag update?</strong><br>Updates vary but are typically released monthly or during seasonal events.</p>
+<p><strong>How do I earn shiny rocks?</strong><br>You receive 100 shiny rocks every day by logging in. You can also purchase them with real money.</p>
+<p><strong>What are fan-made maps?</strong><br>Fan-made maps are custom environments created by players using Unity and modding tools.</p>
+<p><strong>Is there a ranked mode in Gorilla Tag?</strong><br>Not officially, but many players create competitive environments through Discord and community servers.</p>
+<p><strong>Can I play Gorilla Tag on Steam Deck?</strong><br>Only with a VR headset connected externally — Gorilla Tag requires VR support.</p>
+<p><strong>How do I install BepInEx mods?</strong><br>Install BepInEx by placing it in your Gorilla Tag directory and dragging mods into the 'plugins' folder.</p>
+<p><strong>What’s the best Gorilla Tag mod menu?</strong><br>There is no official answer — menus like MonkeyModManager, ShibaGT's menu, and custom loaders are popular.</p>
+<p><strong>Can I play without internet?</strong><br>You can play solo in offline mode, but multiplayer and events require internet.</p>
+<p><strong>How do I wall run in Gorilla Tag?</strong><br>Wall running requires consistent angled hand motions and timing. Start with Mountains or Forest walls.</p>
+<p><strong>Why can’t I hear other players?</strong><br>Check your mic settings in SteamVR or Quest settings. Also verify your in-game microphone toggle.</p>
+<p><strong>Are there Gorilla Tag tournaments?</strong><br>Yes! Many Discord communities host fan tournaments for tagging, branching, or speed challenges.</p>
+<p><strong>Can I get banned for glitching?</strong><br>If it disrupts the game or exploits mechanics, yes — especially in public lobbies.</p>
+<p><strong>How do I reset my shiny rocks?</strong><br>There is no reset. Once spent, they are deducted. You must wait or purchase more.</p>
+<p><strong>What’s the stump used for?</strong><br>The stump is the central hub — you can change your name, color, queue, and access rooms.</p>
+<p><strong>How do I change my game color?</strong><br>Use the computer in the stump to enter a 3-digit code for a custom color.</p>
+<p><strong>What are private rooms?</strong><br>Private rooms are custom-named lobbies you can join with friends — mods are only safe here.</p>
+<p><strong>How do I mute players?</strong><br>Open your hand menu, select the player, and press the mute option.</p>
+<p><strong>What is branching?</strong><br>Branching is using tree branches to quickly move or escape — it’s a core Gorilla Tag movement skill.</p>
+<p><strong>Can I earn rewards in Gorilla Tag?</strong><br>You can earn free daily shiny rocks and sometimes get free cosmetics during events.</p>
+<p><strong>What is the Halloween update?</strong><br>It typically includes spooky cosmetics, themed decorations, and sometimes changes in map lighting.</p>
+<p><strong>How do I get early access to maps?</strong><br>Beta testing is sometimes available through the Gorilla Tag Discord or side-loading beta APKs.</p>
+<p><strong>Are there NPCs in Gorilla Tag?</strong><br>Not in the official game, but modded versions may include NPCs or AI-based features.</p>
+<p><strong>What’s the best way to learn branching?</strong><br>Start in Forest, learn basic routes, and practice until movement becomes instinctive.</p>
+<p><strong>What are long arms mods?</strong><br>Mods that increase arm length, making it easier to climb or move faster — usually used in private rooms.</p>
+<p><strong>What is slippery wall climbing?</strong><br>It’s a high-skill trick where players climb walls with reduced friction — seen in Mountains map.</p>
+<p><strong>Can I play Gorilla Tag seated?</strong><br>Technically yes, but it’s designed for standing VR. You’ll lose mobility seated.</p>
+<p><strong>Do cosmetics give any in-game advantage?</strong><br>No. Cosmetics are purely visual and have no effect on gameplay.</p>
+<p><strong>How do I find a modding community?</strong><br>Check out popular Discords like ShibaGT’s, GorillaTagMods, or r/GorillaTag.</p>
+<p><strong>What is ghost hunting in Gorilla Tag?</strong><br>A community activity where players roleplay hunting 'ghosts' in public/private lobbies.</p>
+<p><strong>What happens if I disconnect mid-game?</strong><br>You’ll leave the lobby. You can reconnect or create/join another room.</p>
+<p><strong>Can I play in slow motion?</strong><br>Not in official modes — but mods can add slow motion or time effects.</p>
+<p><strong>What are infection lobbies?</strong><br>Game mode where one 'infected' player tags others — very popular for learning jukes.</p>
+<p><strong>Are there skins in Gorilla Tag?</strong><br>There are no full-body skins, only cosmetics like hats, masks, and gloves.</p>
+<p><strong>Is Gorilla Tag cross-platform?</strong><br>Yes. Players on SteamVR and Quest can play together.</p>
+<p><strong>How do I change my name in-game?</strong><br>Use the computer in the stump area to set your name.</p>
+<p><strong>Can I get banned from the Discord?</strong><br>Yes. Spamming, toxicity, or breaking rules may result in server bans.</p>
+<p><strong>What is BepInEx used for?</strong><br>It’s a mod framework used to run custom plugins and menus in Gorilla Tag.</p>
+<p><strong>How do I enable FPS display?</strong><br>Use SteamVR performance overlay or third-party tools to show your frame rate.</p>
+<p><strong>What are the best lobbies for new players?</strong><br>Private or infection lobbies are great for practice without pressure.</p>
+<p><strong>Can I create my own cosmetics?</strong><br>Only with mods. Official cosmetics are created by the game dev team.</p>
+<p><strong>Why does my game stutter?</strong><br>Try lowering VR resolution or closing background apps. Also update GPU drivers.</p>
+<p><strong>How can I practice without getting tagged?</strong><br>Use a private room or join casual queues where tagging is disabled.</p>
+<p><strong>What does 'juking' mean?</strong><br>Juking is the act of faking out opponents to avoid being tagged.</p>
+<p><strong>Are mods allowed in public games?</strong><br>No. Mods are only allowed in private lobbies to avoid bans.</p>
+</div>
+<script>
+function filterFAQ() {
+    var input = document.getElementById("searchInput");
+    var filter = input.value.toLowerCase();
+    var items = document.querySelectorAll("#faq-list p");
+    items.forEach(item => {
+        if (item.textContent.toLowerCase().includes(filter)) {
+            item.style.display = "";
+        } else {
+            item.style.display = "none";
+        }
+    });
+}
+</script>
+
+    </section>
+  </main>
+  <script>
+    function toggleDarkMode() {
+      document.body.classList.toggle('dark');
+    }
+  </script>
+</body>
+</html>
